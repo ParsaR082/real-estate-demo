@@ -15,14 +15,15 @@ const iranYekanX = localFont({
   display: "swap",
 });
 
-const doran = localFont({
+const kalameh = localFont({
   src: [
-    { path: "../fonts/Doran-Light.woff2", weight: "300", style: "normal" },
-    { path: "../fonts/Doran-Regular.woff2", weight: "400", style: "normal" },
-    { path: "../fonts/Doran-Medium.woff2", weight: "500", style: "normal" },
-    { path: "../fonts/Doran-Bold.woff2", weight: "700", style: "normal" },
+    { path: "../fonts/KalamehWeb-Light.woff2", weight: "300", style: "normal" },
+    { path: "../fonts/KalamehWeb-Regular.woff2", weight: "400", style: "normal" },
+    { path: "../fonts/KalamehWeb-Medium.woff2", weight: "500", style: "normal" },
+    { path: "../fonts/KalamehWeb-SemiBold.woff2", weight: "600", style: "normal" },
+    { path: "../fonts/KalamehWeb-Bold.woff2", weight: "700", style: "normal" },
   ],
-  variable: "--font-doran",
+  variable: "--font-kalameh",
   display: "swap",
 });
 
@@ -70,7 +71,7 @@ export default function RootLayout({
     <html
       lang="fa"
       dir="rtl"
-      className={`${iranYekanX.variable} ${doran.variable} ${ibmPlexMono.variable} h-full antialiased`}
+      className={`${iranYekanX.variable} ${kalameh.variable} ${ibmPlexMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">{children}</body>
     </html>

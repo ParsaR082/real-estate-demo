@@ -3,7 +3,7 @@
 @theme inline {
   --font-sans: var(--font-iranyekan), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-iranyekan), var(--font-plex-mono), ui-monospace, monospace;
-  --font-display: var(--font-doran), var(--font-iranyekan), Georgia, serif;
+  --font-display: var(--font-kalameh), var(--font-iranyekan), Georgia, serif;
 
   --color-mist-black: #0c0b09;
   --color-mist-deep: #100e0b;
